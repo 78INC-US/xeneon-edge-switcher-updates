@@ -1,6 +1,6 @@
 # Xeneon Edge App Switcher updates
 
-[Download the Windows installer](Xeneon-Edge-App-Switcher-Setup-1.0.17.0.exe) to install the switcher with automatic update prompts for the first time. To see the currently advertised version, open [latest.txt](latest.txt).
+[Download the Windows installer](Xeneon-Edge-App-Switcher-Setup-1.0.18.0.exe) to install the switcher with automatic update prompts for the first time. To see the currently advertised version, open [latest.txt](latest.txt).
 
 Version 1.0.17 and newer check at startup and every 30 seconds while running. End users can also choose **Options → Update** to check immediately. The installer runs only after they accept the prompt.
 
